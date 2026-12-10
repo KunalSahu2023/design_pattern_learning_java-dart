@@ -19,7 +19,7 @@ public enum AppConfigEnum {
         return appName;
     }
 
-    public BigDecimal getGstrate(){
+    public BigDecimal getGstRate(){
         return gstRate;
     }
 

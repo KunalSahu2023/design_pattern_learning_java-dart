@@ -1,4 +1,8 @@
 package com.quickbite.payment;
 
-public class CODCheckout {
+public class CodCheckout extends Checkout{
+    @Override
+    protected PaymentMethod createPaymentMethod() {
+        return new CashOnDelivery();
+    }
 }

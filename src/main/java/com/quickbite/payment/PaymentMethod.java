@@ -1,4 +1,8 @@
 package com.quickbite.payment;
 
-public class PaymewntMethod {
+import java.math.BigDecimal;
+
+public interface PaymentMethod {
+    PaymentType type();
+    PaymentResult pay(BigDecimal amount);
 }

@@ -6,12 +6,14 @@ public final class AppConfig {
     private final String appName;
     private final BigDecimal gstRate;
     private final BigDecimal deliveryFee;
+    private final BigDecimal codLimit;
 
     // Rule 1: Private Constructor
     private AppConfig(){
         this.appName = "Quick Bite";
         this.gstRate = new BigDecimal("0.05");
         this.deliveryFee = new BigDecimal("20.00");
+        this.codLimit = new BigDecimal("2000.00");
         System.out.println("[AppConfig Created]");
     }
 
@@ -35,4 +37,5 @@ public final class AppConfig {
     public BigDecimal getDeliveryFee(){
         return deliveryFee;
     }
+    public  BigDecimal getCodLimit(){ return codLimit;}
 }
